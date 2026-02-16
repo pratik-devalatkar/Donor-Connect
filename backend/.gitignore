@@ -1,0 +1,9 @@
+node_modules/
+.env
+uploads/*.jpg
+uploads/*.png
+uploads/*.gif
+uploads/certificates/*.pdf
+.DS_Store
+*.log
+npm-debug.log*
