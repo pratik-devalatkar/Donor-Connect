@@ -95,7 +95,7 @@ function AdminDashboard() {
                 <th>NGO Name</th>
                 <th>Contact Person</th>
                 <th>Email</th>
-                <th>Registration #</th>
+                <th>Registration Number</th>
                 <th>Actions</th>
               </tr>
             </thead>
